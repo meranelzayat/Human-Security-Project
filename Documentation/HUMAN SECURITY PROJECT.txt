@@ -1,0 +1,33 @@
+HUMAN SECURITY PROJECT
+
+Phishing awareness campaign
+
+gophish -version
+ pgrep -af gophish
+  cd ~/gophish
+  sudo ./gophish
+
+open the link username=admin 
+
+
+aiosmtpd
+
+python -m aiosmtpd -n -l 127.0.0.1:1025
+
+to make the email that you sent from gophish appear on the terminal not actually sent throw the internet
+
+
+
+SET
+ 
+mkdir -p ~/human-security-demo
+cd ~/human-security-demo
+nano awareness.html
+
+and write the HTML code that you want to appear
+
+
+python3 -m http.server 8000 --bind 127.0.0.1
+
+
+
